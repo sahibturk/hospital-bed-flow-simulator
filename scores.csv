@@ -1,0 +1,4 @@
+scenario,mean_p90_hours,mean_hours_saved,p05_saving,p95_saving,mean_share_over_4h
+Current,18.72166,0.00000,0.00000,0.00000,0.37232
+Faster turnover,13.29428,5.42738,2.16882,12.73136,0.26825
+Two extra beds,8.66143,10.06024,2.64156,23.68102,0.17090

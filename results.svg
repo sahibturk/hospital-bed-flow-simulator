@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 288" font-family="sans-serif" fill="#163045">
+<rect width="100%" height="100%" fill="#f2f7fa" rx="16"/>
+<text x="28" y="38" font-size="23" font-weight="bold">Mean P90 wait in hours</text>
+<text x="28" y="69" fill="#087e74">Mean P90 Hours</text>
+<text x="28" y="110">Current</text>
+<rect x="215" y="94" width="444.99999999999994" height="14" fill="#087e74"/>
+<text x="670.0" y="107">18.72</text>
+<text x="28" y="170">Faster Turnover</text>
+<rect x="215" y="154" width="315.9952584204131" height="14" fill="#087e74"/>
+<text x="540.9952584204132" y="167">13.29</text>
+<text x="28" y="230">Two Extra Beds</text>
+<rect x="215" y="214" width="205.87563869468227" height="14" fill="#087e74"/>
+<text x="430.87563869468227" y="227">8.66</text>
+</svg>
